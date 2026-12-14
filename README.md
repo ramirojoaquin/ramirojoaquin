@@ -39,3 +39,5 @@ The rule I work by: nothing counts as resolved because a command exited without 
 ## Music
 
 Pianist, singer and producer of tango, Argentine folk and Latin American music. Solo concert at Steinway & Sons in Aarhus, Denmark (2022). Endorsed artist for TEControl and Samplemodeling. My YouTube channel about music technology has 11,100 subscribers and over 900,000 views.
+
+Higher technical degree in Sound Engineering (Técnico Superior en Sonido) from La Metro, escuela de comunicación audiovisual (2005 to 2008).
