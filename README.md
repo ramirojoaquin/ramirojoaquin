@@ -1,4 +1,4 @@
-# Ramiro Joaquin Gómez Massetti
+# Ramiro Joaquín Gómez Massetti
 
 **Solutions Architect.** Linux infrastructure, web development and AI agent systems.
 Founder and CTO at [Sinfonix](https://sinfonix.ai) · Owner and Director at [Monster Productions](https://monsterprod.com) (NYC) · 19 years in tech · Pianist.
